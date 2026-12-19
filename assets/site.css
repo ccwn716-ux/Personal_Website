@@ -8,7 +8,6 @@ html,body {
   html {
     scroll-behavior: smooth;
   }
-
 }
 
 #el-site {
@@ -105,7 +104,7 @@ html,body {
 
 #el-site .label {
   display: block;
-  font-size: 13px;
+  font-size: 0.875rem;
   font-weight: 700;
   letter-spacing: .1em;
   text-transform: uppercase;
@@ -192,17 +191,6 @@ html,body {
   border: 1px solid #809ab4;
 }
 
-#el-site .cta .social {
-  border-bottom: 1px solid var(--note);
-  min-height: auto;
-  padding: 2px 0;
-}
-
-#el-site .cta .social:hover {
-  text-decoration: none;
-  color: var(--accent);
-}
-
 #el-site section {
   scroll-margin-top: 16px;
 }
@@ -226,17 +214,53 @@ html,body {
   line-height: 1.25;
 }
 
-#el-site .work-head {
-  display: flex;
-  align-items: baseline;
-  gap: 22px;
-  justify-content: space-between;
-  padding-bottom: 32px;
+#el-site #work-title {
+  margin-bottom: clamp(28px,3.8cqw,50px);
 }
 
-#el-site .work-head p {
+#el-site .story, #el-site .model-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 2fr) minmax(0, 3fr);
+  gap: clamp(30px,6.1cqw,82px);
+}
+
+#el-site .story {
+  border-top: 1px solid var(--hair);
+  padding-block: clamp(30px,3.7cqw,52px);
+}
+
+#el-site .story:last-child {
+  padding-bottom: 0;
+}
+
+#el-site .story h3 {
+  max-width: 24ch;
+  text-wrap: balance;
+  margin-top: 12px;
+}
+
+#el-site .story-text, #el-site .model-copy > p:not(.label), #el-site noscript {
   color: var(--note);
-  font-size: 15px;
+  font-size: clamp(1.0625rem,1.45cqw,1.1875rem);
+  line-height: 1.6;
+  text-wrap: pretty;
+}
+
+#el-site .story-text p + p {
+  margin-top: 14px;
+}
+
+#el-site .model-copy h2 {
+  font-size: clamp(35px,3.9cqw,54px);
+  margin: 12px 0 22px;
+}
+
+#el-site .model-copy p + p {
+  margin-top: 16px;
+}
+
+#el-site #method {
+  margin-top: clamp(32px,4.2cqw,60px);
 }
 
 #el-site details {
@@ -286,7 +310,7 @@ html,body {
   color: var(--note);
 }
 
-#el-site .casecopy p+p,#el-site .intro p+p {
+#el-site .casecopy p+p {
   margin-top: 13px;
 }
 
@@ -296,9 +320,10 @@ html,body {
 }
 
 #el-site .example {
-  background: #eff5fa;
-  padding: clamp(22px,3.7cqw,40px);
-  margin: 26px 0 2px;
+  background: #fff;
+  padding: clamp(22px,3.2cqw,40px);
+  align-self: start;
+  border: 1px solid #dbe6ef;
   border-radius: 12px;
   font-size: 16px;
   color: var(--ink);
@@ -311,7 +336,7 @@ html,body {
 
 #el-site .adjust {
   display: grid;
-  grid-template-columns: 1fr 1fr;
+  grid-template-columns: repeat(2, minmax(0,1fr));
   gap: 18px 28px;
   margin: 8px 0 16px;
 }
@@ -352,7 +377,7 @@ html,body {
   transform: none;
 }
 
-#el-site .casecopy .example[hidden] {
+#el-site .example[hidden] {
   display: none;
 }
 
@@ -386,48 +411,6 @@ html,body {
   background: #f2f6fa;
 }
 
-#el-site .profile {
-  display: grid;
-  grid-template-columns: 1fr 1.3fr;
-  gap: 9%;
-}
-
-#el-site .intro p {
-  font-size: 18px;
-  margin-top: 24px;
-  color: var(--note);
-}
-
-#el-site .entries article {
-  padding: 22px 0;
-  border-top: 1px solid var(--hair);
-}
-
-#el-site .entries article:first-child {
-  padding-top: 0;
-  border: none;
-}
-
-#el-site .entries article:last-child {
-  padding-bottom: 0;
-}
-
-#el-site .entries h3 {
-  font-size: 21px;
-  margin: 5px 0 6px;
-}
-
-#el-site .entries p {
-  color: var(--note);
-  font-size: 16px;
-}
-
-#el-site .entries .when {
-  font-size: 14px;
-  color: #235185;
-  font-weight: 600;
-}
-
 #el-site footer {
   background: #102943;
   color: #fff;
@@ -437,17 +420,24 @@ html,body {
   margin-bottom: 15px;
 }
 
-#el-site footer .bigmail {
-  font-size: clamp(22px,3.25cqw,44px);
-  color: #badaff;
-  line-height: 1.22;
-  letter-spacing: -.045em;
-  overflow-wrap: anywhere;
+#el-site footer .profile-link {
+  display: inline-block;
+  color: #bedbff;
+  font-size: clamp(19px,2.2cqw,29px);
+  letter-spacing: -.025em;
+  text-decoration: underline;
+  text-underline-offset: 6px;
+  text-decoration-thickness: 1px;
+  padding: 8px 0;
+}
+
+#el-site footer .profile-link:hover {
+  color: #fff;
 }
 
 #el-site footer .endline {
   flex-wrap: wrap;
-  margin-top: 44px;
+  margin-top: 32px;
   border-top: 1px solid #41607e;
   padding-top: 20px;
   gap: 16px 28px;
@@ -465,6 +455,13 @@ html,body {
   color: #c4d7e8;
 }
 
+@container (max-width:1000px) {
+  #el-site .adjust {
+    grid-template-columns: 1fr;
+    gap: 8px;
+  }
+}
+
 @container (max-width:870px) {
   #el-site .hero {
     grid-template-columns: 53fr 47fr;
@@ -472,11 +469,6 @@ html,body {
 
   #el-site h1 {
     font-size: 8.6cqw;
-  }
-
-  #el-site .work-head {
-    flex-wrap: wrap;
-    gap: 10px;
   }
 
   #el-site .scene {
@@ -489,19 +481,10 @@ html,body {
     padding-right: 2%;
   }
 
-  #el-site .profile {
-    gap: 6%;
+  #el-site .model-grid {
+    grid-template-columns: minmax(0,1fr);
+    gap: 26px;
   }
-
-  #el-site .adjust {
-    grid-template-columns: 1fr;
-    gap: 8px;
-  }
-
-  #el-site .intro p {
-    font-size: 17px;
-  }
-
 }
 
 @container (max-width:690px) {
@@ -522,12 +505,9 @@ html,body {
     padding: 7px 12px;
   }
 
-  #el-site .hero,#el-site .profile {
+  #el-site .hero {
     grid-template-columns: 1fr;
     gap: 32px;
-  }
-
-  #el-site .hero {
     padding: 40px 0 35px;
   }
 
@@ -552,16 +532,18 @@ html,body {
   }
 
   #el-site .label {
-    font-size: 12px;
+    font-size: 0.8125rem;
   }
 
-  #el-site .work-head {
-    display: block;
-    padding-bottom: 24px;
+  #el-site .story {
+    grid-template-columns: minmax(0,1fr);
+    gap: 16px;
   }
 
-  #el-site .work-head p {
-    margin-top: 10px;
+  #el-site .story h3 {
+    max-width: none;
+    margin-top: 6px;
+    text-wrap: pretty;
   }
 
   #el-site summary {
@@ -590,11 +572,6 @@ html,body {
   #el-site footer .endline span {
     width: 100%;
   }
-
-  #el-site .entries h3 {
-    font-size: 20px;
-  }
-
 }
 
 @container (max-width:420px) {
@@ -606,10 +583,11 @@ html,body {
 
   #el-site .brand {
     flex-shrink: 0;
+    font-size: 25px;
   }
 
   #el-site nav {
-    gap: 12px;
+    gap: clamp(8px,3cqw,12px);
     flex-wrap: wrap;
   }
 
@@ -617,27 +595,28 @@ html,body {
     padding: 6px 9px;
   }
 
-  #el-site .brand {
-    font-size: 25px;
-  }
-
   #el-site .cta .primary {
     padding: 11px 16px;
-  }
-
-  #el-site .cta {
-    gap: 18px;
   }
 
   #el-site .cta a {
     font-size: 15px;
   }
+}
 
+@media (prefers-reduced-motion:no-preference) {
+  #el-site .hero > div {
+    animation: intro 420ms ease-out both;
+  }
+
+  @keyframes intro {
+    from { opacity: .35; transform: translateY(8px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
 }
 
 @media (prefers-reduced-motion:reduce) {
   #el-site * {
     transition: none!important;
   }
-
 }

@@ -4,30 +4,35 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#e9f2fb">
-  <meta name="description" content="An interactive freight pricing example. Explore how volume discounts and changing costs affect the operating margin on a lane.">
-  <title>Freight pricing | Logistics portfolio</title>
+  <title>Evelyn Lu | Logistics Partnerships &amp; Pricing</title>
+  <meta name="description" content="Evelyn Lu’s carrier-side work in U.S. logistics partnerships, supplier negotiations, capacity planning and freight pricing. Explore selected projects and an interactive pricing model.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Evelyn Lu | Logistics Partnerships &amp; Pricing">
+  <meta property="og:description" content="From sourcing fleet fuel to planning refrigerated capacity, see how I evaluate costs and service commitments for a U.S. carrier.">
   <link rel="icon" href="./assets/favicon.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="./assets/site.css">
+  <link rel="stylesheet" href="./assets/site.css?v=2">
   <script defer src="./assets/pricing.js"></script>
 </head>
 <body>
   <div id="el-site">
-    <a class="skip" href="#model">Skip to the pricing model</a>
+    <a class="skip" href="#work">Skip to selected work</a>
     <div class="mast" id="home">
       <header class="frame">
-        <a class="brand" href="#home">Portfolio<span>.</span></a>
+        <a class="brand" href="#home" aria-label="Evelyn Lu home">EL<span>.</span></a>
         <nav aria-label="Main navigation">
-          <a href="#model">Calculator</a>
-          <a href="#method">Method</a>
+          <a href="#work">Experience</a>
+          <a href="#model">Pricing demo</a>
+          <a class="rbutton" href="https://www.linkedin.com/in/evelyn-lu-465b3b264/" target="_blank" rel="noopener noreferrer me" aria-label="Evelyn Lu on LinkedIn, opens in a new tab">LinkedIn</a>
         </nav>
       </header>
       <div class="frame hero">
         <div>
-          <p class="label">Logistics &amp; transportation</p>
-          <h1>Freight<br>pricing<span>.</span></h1>
-          <p class="bio">A customer offers more freight in exchange for a lower rate. How much can a carrier discount each move and still meet its margin target?</p>
+          <p class="label">U.S. port &amp; rail logistics</p>
+          <h1>Evelyn Lu<span>.</span></h1>
+          <p class="role">Logistics Partnerships &amp; Pricing</p>
+          <p class="bio">I co-manage <strong>20+ B2B accounts</strong> for a carrier serving New York and New Jersey. I negotiate freight rates, evaluate suppliers, and plan capacity for peak demand.</p>
           <div class="cta">
-            <a class="primary" href="#model">Try the calculator</a>
+            <a class="primary" href="#work">Explore my work</a>
           </div>
         </div>
         <figure class="scene">
@@ -35,67 +40,109 @@
         </figure>
       </div>
     </div>
-    <main class="frame">
-      <section id="model" class="block" aria-labelledby="model-title">
-        <h2 id="model-title">Lane economics</h2>
-        <div class="example" id="el-example" hidden>
-          <h3>Test a volume discount</h3>
-          <p>Start with a rate of 100 and a cost of 80 per move. Adjust either slider to see whether the new margin meets a 15% target. All values are illustrative.</p>
-          <div class="adjust">
-            <div>
-              <div class="slider-label">
-                <label for="el-offer">Volume discount</label>
-                <span id="el-discount-value" aria-hidden="true">5%</span>
-              </div>
-              <input id="el-offer" type="range" min="0" max="15" step="1" value="5">
-            </div>
-            <div>
-              <div class="slider-label">
-                <label for="el-cost">Change in cost</label>
-                <span id="el-cost-value" aria-hidden="true">+3%</span>
-              </div>
-              <input id="el-cost" type="range" min="-10" max="15" step="1" value="3">
-            </div>
+    <main>
+      <section id="work" class="frame block" aria-labelledby="work-title">
+        <h2 id="work-title">Selected experience</h2>
+        <article class="story">
+          <div>
+            <p class="label">Business development</p>
+            <h3>From carrier qualification to repeat business</h3>
           </div>
-          <div class="result" aria-live="polite" aria-atomic="true">
-            <strong id="el-margin">13.3% operating margin</strong>
-            <span id="el-gap">1.7 percentage points below the 15% target.</span>
-            <span id="el-limit">The maximum discount at the 15% target is 3.0% (rounded down).</span>
+          <div class="story-text">
+            <p>Freight forwarders, importers, and distributors often start with a few shipments. Before the first pickup, I guide our carrier through the customer’s qualification process, coordinate insurance and compliance documents, and negotiate rates and payment terms.</p>
+            <p>Once shipments are moving, I use quarterly service reports to discuss performance with customers and identify additional lanes we can support.</p>
           </div>
-        </div>
-        <noscript>
-          <p>At a rate of 100 and a cost of 80, the operating margin is 20%. With a 5% discount and a 3% cost increase, the margin falls to 13.3%. Enable JavaScript to change the inputs.</p>
-        </noscript>
+        </article>
+        <article class="story">
+          <div>
+            <p class="label">Strategic sourcing</p>
+            <h3>Negotiating a fleet-wide fuel agreement</h3>
+          </div>
+          <div class="story-text">
+            <p>Before a warehouse move, I compared our fuel card program with direct diesel delivery to the new yard. I used historical fuel consumption to evaluate regional suppliers’ bids at the same volume.</p>
+            <p>I negotiated preferred diesel pricing and helped establish a direct supplier relationship for <strong>on-site fueling across the fleet</strong>.</p>
+          </div>
+        </article>
+        <article class="story">
+          <div>
+            <p class="label">Capacity planning</p>
+            <h3>Securing refrigerated capacity before summer</h3>
+          </div>
+          <div class="story-text">
+            <p>Customers flagged a seasonal increase in refrigerated freight months in advance. Drivers depended on terminal equipment to power those containers, so I helped plan leases for dedicated generators and incorporated the new service into customer quotes.</p>
+            <p>Drivers spent about an hour less waiting per affected pickup. We estimate that saved <strong>300 driver hours</strong> over three peak-season months.</p>
+          </div>
+        </article>
+        <article class="story">
+          <div>
+            <p class="label">Performance &amp; risk</p>
+            <h3>Using fleet data to plan equipment leases</h3>
+          </div>
+          <div class="story-text">
+            <p>Each month, I reviewed driver wait times, trips without a trailer, and equipment utilization with dispatch. In quarterly capacity reviews, we weighed shipment forecasts against supplier lead times to decide when to lease more chassis.</p>
+            <p>I worked with IT to define and test a dispatch dashboard that combines shipment ETAs, exception alerts, and equipment return instructions. The dashboard is still in internal testing.</p>
+          </div>
+        </article>
       </section>
-      <section id="method" aria-labelledby="method-title">
-        <div class="work-head">
-          <h2 id="method-title">How the model works</h2>
+      <section id="model" class="background block" aria-labelledby="model-title">
+        <div class="frame model-grid">
+          <div class="model-copy">
+            <p class="label">Commercial analysis</p>
+            <h2 id="model-title">Pricing a volume discount</h2>
+            <p>When a customer offers more freight in exchange for a lower rate, I use Excel models to test how fuel, driver time, tolls, and equipment costs affect the margin on that lane.</p>
+            <p>This independent demo uses simulated figures. Try a discount and see how much room remains for a cost increase.</p>
+          </div>
+          <div class="example" id="el-example" hidden>
+            <h3>Test a rate change</h3>
+            <p>Start with a rate of 100 and a cost of 80 per move. Adjust the sliders to test a 15% margin target.</p>
+            <div class="adjust">
+              <div>
+                <div class="slider-label">
+                  <label for="el-offer">Volume discount</label>
+                  <span id="el-discount-value" aria-hidden="true">5%</span>
+                </div>
+                <input id="el-offer" type="range" min="0" max="15" step="1" value="5">
+              </div>
+              <div>
+                <div class="slider-label">
+                  <label for="el-cost">Change in cost</label>
+                  <span id="el-cost-value" aria-hidden="true">+3%</span>
+                </div>
+                <input id="el-cost" type="range" min="-10" max="15" step="1" value="3">
+              </div>
+            </div>
+            <div class="result" aria-live="polite" aria-atomic="true">
+              <strong id="el-margin">13.3% operating margin</strong>
+              <span id="el-gap">1.7 percentage points below the 15% target.</span>
+              <span id="el-limit">The maximum discount at the 15% target is 3.0% (rounded down).</span>
+            </div>
+          </div>
+          <noscript>
+            <p>At a rate of 100 and a cost of 80, the operating margin is 20%. With a 5% discount and a 3% cost increase, the margin falls to 13.3%. Enable JavaScript to change the inputs.</p>
+          </noscript>
         </div>
-        <details open>
-          <summary>
-            <span class="label">Margin</span>
-            <span class="case-title">How much of the rate remains after costs?</span>
-          </summary>
-          <div class="casecopy">
-            <p>Subtract the cost of a move from the discounted rate, then divide by the discounted rate. With a 5% discount and a 3% cost increase, the new rate is 95 and the cost is 82.40. That leaves 12.60 per move, or a 13.3% operating margin.</p>
-          </div>
-        </details>
-        <details>
-          <summary>
-            <span class="label">Target rate</span>
-            <span class="case-title">What is the largest sustainable discount?</span>
-          </summary>
-          <div class="casecopy">
-            <p>To keep a 15% margin, costs can account for at most 85% of the rate. Divide the new cost by 0.85 to find the minimum rate. The calculator rounds discounts down to the nearest tenth of a percentage point so the target still holds.</p>
-            <p>If the minimum rate exceeds the starting rate, the calculator shows the increase needed. Extra volume only lowers the cost per move if it changes how the lane operates. Use the cost slider to test that assumption.</p>
-          </div>
-        </details>
+        <div class="frame" id="method">
+          <details>
+            <summary>
+              <span class="label">Method</span>
+              <span class="case-title">How does the model calculate the discount limit?</span>
+            </summary>
+            <div class="casecopy">
+              <p>Subtract the new cost from the discounted rate and divide by that rate. For example, a 5% discount brings the rate to 95. A 3% cost increase brings the cost to 82.40. That leaves 12.60 per move, or a 13.3% operating margin.</p>
+              <p>To preserve a 15% margin, costs can account for at most 85% of the rate. Divide the new cost by 0.85 to find the minimum rate. The model rounds discounts down to the nearest tenth of a percentage point. If the minimum rate exceeds 100, it shows the necessary increase instead.</p>
+            </div>
+          </details>
+        </div>
       </section>
     </main>
     <footer>
-      <div class="frame endline">
-        <span>Logistics portfolio</span>
-        <a href="#home">Back to top</a>
+      <div class="frame block">
+        <h2>Let’s talk logistics.</h2>
+        <a class="profile-link" href="https://www.linkedin.com/in/evelyn-lu-465b3b264/" target="_blank" rel="noopener noreferrer me">Connect with me on LinkedIn</a>
+        <div class="endline">
+          <span>Evelyn Lu</span>
+          <a href="#home">Back to top</a>
+        </div>
       </div>
     </footer>
   </div>
