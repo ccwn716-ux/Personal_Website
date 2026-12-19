@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#e9f2fb">
+  <meta name="description" content="An interactive freight pricing example. Explore how volume discounts and changing costs affect the operating margin on a lane.">
+  <title>Freight pricing | Logistics portfolio</title>
+  <link rel="icon" href="./assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="./assets/site.css">
+  <script defer src="./assets/pricing.js"></script>
+</head>
+<body>
+  <div id="el-site">
+    <a class="skip" href="#model">Skip to the pricing model</a>
+    <div class="mast" id="home">
+      <header class="frame">
+        <a class="brand" href="#home">Portfolio<span>.</span></a>
+        <nav aria-label="Main navigation">
+          <a href="#model">Calculator</a>
+          <a href="#method">Method</a>
+        </nav>
+      </header>
+      <div class="frame hero">
+        <div>
+          <p class="label">Logistics &amp; transportation</p>
+          <h1>Freight<br>pricing<span>.</span></h1>
+          <p class="bio">A customer offers more freight in exchange for a lower rate. How much can a carrier discount each move and still meet its margin target?</p>
+          <div class="cta">
+            <a class="primary" href="#model">Try the calculator</a>
+          </div>
+        </div>
+        <figure class="scene">
+          <img src="./assets/port.svg" width="662" height="471" alt="A gantry crane transfers containers between a ship and a truck yard." fetchpriority="high">
+        </figure>
+      </div>
+    </div>
+    <main class="frame">
+      <section id="model" class="block" aria-labelledby="model-title">
+        <h2 id="model-title">Lane economics</h2>
+        <div class="example" id="el-example" hidden>
+          <h3>Test a volume discount</h3>
+          <p>Start with a rate of 100 and a cost of 80 per move. Adjust either slider to see whether the new margin meets a 15% target. All values are illustrative.</p>
+          <div class="adjust">
+            <div>
+              <div class="slider-label">
+                <label for="el-offer">Volume discount</label>
+                <span id="el-discount-value" aria-hidden="true">5%</span>
+              </div>
+              <input id="el-offer" type="range" min="0" max="15" step="1" value="5">
+            </div>
+            <div>
+              <div class="slider-label">
+                <label for="el-cost">Change in cost</label>
+                <span id="el-cost-value" aria-hidden="true">+3%</span>
+              </div>
+              <input id="el-cost" type="range" min="-10" max="15" step="1" value="3">
+            </div>
+          </div>
+          <div class="result" aria-live="polite" aria-atomic="true">
+            <strong id="el-margin">13.3% operating margin</strong>
+            <span id="el-gap">1.7 percentage points below the 15% target.</span>
+            <span id="el-limit">The maximum discount at the 15% target is 3.0% (rounded down).</span>
+          </div>
+        </div>
+        <noscript>
+          <p>At a rate of 100 and a cost of 80, the operating margin is 20%. With a 5% discount and a 3% cost increase, the margin falls to 13.3%. Enable JavaScript to change the inputs.</p>
+        </noscript>
+      </section>
+      <section id="method" aria-labelledby="method-title">
+        <div class="work-head">
+          <h2 id="method-title">How the model works</h2>
+        </div>
+        <details open>
+          <summary>
+            <span class="label">Margin</span>
+            <span class="case-title">How much of the rate remains after costs?</span>
+          </summary>
+          <div class="casecopy">
+            <p>Subtract the cost of a move from the discounted rate, then divide by the discounted rate. With a 5% discount and a 3% cost increase, the new rate is 95 and the cost is 82.40. That leaves 12.60 per move, or a 13.3% operating margin.</p>
+          </div>
+        </details>
+        <details>
+          <summary>
+            <span class="label">Target rate</span>
+            <span class="case-title">What is the largest sustainable discount?</span>
+          </summary>
+          <div class="casecopy">
+            <p>To keep a 15% margin, costs can account for at most 85% of the rate. Divide the new cost by 0.85 to find the minimum rate. The calculator rounds discounts down to the nearest tenth of a percentage point so the target still holds.</p>
+            <p>If the minimum rate exceeds the starting rate, the calculator shows the increase needed. Extra volume only lowers the cost per move if it changes how the lane operates. Use the cost slider to test that assumption.</p>
+          </div>
+        </details>
+      </section>
+    </main>
+    <footer>
+      <div class="frame endline">
+        <span>Logistics portfolio</span>
+        <a href="#home">Back to top</a>
+      </div>
+    </footer>
+  </div>
+</body>
+</html>
