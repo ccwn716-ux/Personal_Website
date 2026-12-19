@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 260" role="img" aria-label="Diesel tanker making a yard delivery">
+<defs>
+  <linearGradient id="metal" x2="0" y2="1"><stop stop-color="#bad0e7"/><stop offset=".19" stop-color="#fff"/><stop offset=".56" stop-color="#edf6ff"/><stop offset=".83" stop-color="#aac6e1"/><stop offset="1" stop-color="#7498bf"/></linearGradient>
+  <linearGradient id="paint" x2="0" y2="1"><stop stop-color="#498af3"/><stop offset=".54" stop-color="#235ed2"/><stop offset="1" stop-color="#17429e"/></linearGradient>
+  <g id="wheel">
+    <circle r="19" fill="#102746"/><circle r="14.8" stroke="#395372" fill="none"/>
+    <circle r="11.5" fill="#c9dbeb"/><circle r="8.5" fill="#6d8caf"/>
+    <circle transform="rotate(0)" cy="-6.7" r="1.35" fill="#243f65"/><circle transform="rotate(45)" cy="-6.7" r="1.35" fill="#243f65"/><circle transform="rotate(90)" cy="-6.7" r="1.35" fill="#243f65"/><circle transform="rotate(135)" cy="-6.7" r="1.35" fill="#243f65"/><circle transform="rotate(180)" cy="-6.7" r="1.35" fill="#243f65"/><circle transform="rotate(225)" cy="-6.7" r="1.35" fill="#243f65"/><circle transform="rotate(270)" cy="-6.7" r="1.35" fill="#243f65"/><circle transform="rotate(315)" cy="-6.7" r="1.35" fill="#243f65"/>
+    <circle r="4.1" fill="#eff7ff"/>
+  </g>
+</defs>
+<rect width="640" height="260" fill="#e4effd"/>
+<circle cx="119" cy="80" r="44" fill="#fff" opacity=".82"/>
+<path fill="#fff" opacity=".65" d="M71 63h92a15 15 0 0 0-18-10 24 24 0 0 0-43-1 27 27 0 0 0-31 11Zm345-14h78q-6-11-19-9-18-26-39 1-13-3-20 8Z"/>
+<g fill="#c8ddf4">
+  <path d="M0 192v-68h36V99h40v28h60v-16h66V99h57v39h21v-10h124v-23h84v19h48v-20h49V87l55 18v87Z"/>
+  <path d="M530 132V88q25-13 50 0v44zm59 0V76q18-10 39 0v56z"/>
+</g>
+<path fill="#b6cde1" d="M0 170h640v90H0z"/><path fill="#cadfec" d="M0 178h640v82H0z"/>
+<path stroke="#f6fcff" stroke-width="3" stroke-dasharray="50 28" d="M0 235h640"/>
+<ellipse cx="319" cy="209" rx="295" ry="8" fill="#41668b" opacity=".24"/>
+<path fill="#102b4e" d="M65 167h203v25H65zM180 158h407v14H180zM470 171h106v18H470z"/>
+<path fill="#3c587a" d="M298 172h9v26h-9zm-4 26h18v4h-18zm14-26 21 1-21 14zM582 171h6v24h-6z"/>
+<path fill="#fa713c" d="M578 192h15v5h-15z"/>
+<path fill="#183b6c" d="M140 168h12V80h-12z"/><rect x="141" y="82" width="6" height="72" fill="#92afcd"/>
+<path fill="url(#paint)" d="M45 187v-33q0-10 10-12l29-6 13-29q3-6 11-6h24q6 0 6 7v60h13v17h-42q-4-21-26-21t-25 23Z"/>
+<path fill="#0e3058" d="m90 136 11-27h29v27z"/><path fill="#82c5ed" d="m96 132 9-20h20v20z"/>
+<path fill="#c7edff" d="m96 132 9-20h11l-14 20z"/>
+<path d="M93 139v22l15 10h23v-32z" fill="#245ac7" stroke="#163e89"/>
+<path stroke="#cfe3f3" stroke-width="3" d="M119 144h8M42 171h15"/>
+<path fill="#14355c" d="M39 177h19v12H39zm6-26h5v16h-5zM88 127h5v15h-5z"/>
+<rect x="53" y="155" width="11" height="6" rx="2" fill="#ffd481"/><rect x="110" y="174" width="47" height="18" rx="4" fill="url(#metal)"/>
+<path stroke="#365680" stroke-width="3" d="M119 174v18m27-18v18"/>
+<path stroke="#486a90" stroke-width="3" fill="none" d="M253 82V60h265v22M313 60v12m69-12v12m68-12v12"/>
+<rect x="190" y="71" width="391" height="88" rx="42" fill="url(#metal)" stroke="#819fc0" stroke-width="1.5"/>
+<path fill="#245ec7" d="M190 111h391q1 9-2 16H192q-2-7-2-16Z"/>
+<path fill="#fb7335" d="M192 130h386l-2 5H195z"/>
+<path d="M239 72q-12 42 0 86M305 72q-12 42 0 86M470 72q-12 42 0 86M536 72q-12 42 0 86" stroke="#6184aa" stroke-width="4" fill="none"/>
+<path d="M241 72q-12 42 0 86M307 72q-12 42 0 86M472 72q-12 42 0 86M538 72q-12 42 0 86" stroke="#c0d9ed" stroke-width="2" fill="none"/>
+<circle cx="386" cy="114" r="29" fill="#fff"/><path fill="#245ec7" d="M386 93q16 18 16 26a16 16 0 1 1-32 0q0-8 16-26Z"/><path d="M377 118q0 8 8 10" stroke="#99d7ff" stroke-width="3" stroke-linecap="round" fill="none"/>
+<path d="M323 171v12h119v-12M568 83v71h12V90" stroke="#48698a" stroke-width="4" fill="none"/>
+<path d="M568 94h12M568 103h12M568 112h12M568 121h12M568 130h12M568 139h12M568 148h12" stroke="#48698a" stroke-width="2"/>
+<rect x="355" y="171" width="50" height="19" rx="3" fill="#567497"/><circle cx="364" cy="180" r="4" fill="#ff9259"/>
+<path stroke="#c3d9eb" stroke-width="3" d="M170 162h415"/><path stroke="#f56b36" stroke-width="3" stroke-dasharray="14 22" d="M170 162h415"/>
+<use href="#wheel" x="82" y="190"/><use href="#wheel" x="186" y="190"/><use href="#wheel" x="229" y="190"/><use href="#wheel" x="507" y="190"/><use href="#wheel" x="550" y="190"/>
+</svg>
